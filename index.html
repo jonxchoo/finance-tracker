@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <input type="number" id="numInput" placeholder="Enter amount">
+        <button id="submitBtn">Add Expense</button>
+        <button id="resetBtn">Clear</button>
+        <p id="message"></p>
+
+        <select id="categoryInput">
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Leisure">Leisure</option>
+        </select>
+
+        <ul id="historyList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
